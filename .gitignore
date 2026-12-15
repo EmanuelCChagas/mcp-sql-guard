@@ -1,0 +1,21 @@
+## .NET build & IDE artifacts
+bin/
+obj/
+out/
+PublishProfiles/
+TestResults/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+*.cache
+.vs/
+.vscode/
+.idea/
+
+## Local databases & audit logs
+*.db
+*.sqlite
+*.sqlite3
+*.jsonl
+*.log
